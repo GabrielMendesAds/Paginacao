@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Atividade 13/03 - Duas Listas</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 40px;
+            background-color: #fff;
+            color: #333;
+        }
+
+        /* Títulos das seções com o bullet azul da imagem */
+        h3 {
+            font-weight: normal;
+            font-size: 24px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        h3::before {
+            content: "•";
+            color: #7493ad;
+            margin-right: 10px;
+            font-size: 30px;
+        }
+
+        /* --- ESTRUTURA DA PAGINAÇÃO --- */
+
+        .paginacao {
+            list-style: none;
+            display: flex;
+            padding: 0;
+            margin: 20px 0 60px 50px; /* Alinhamento conforme a imagem */
+        }
+
+        /* Combinador de Filho Direto para os itens da lista */
+        .paginacao > li {
+            border: 1px solid #dee2e6;
+            background-color: #fff;
+        }
+
+        /* Combinador de Irmão Adjacente para evitar bordas duplas */
+        .paginacao li + li {
+            border-left: none;
+        }
+
+        /* Estilo dos Links */
+        .paginacao li a {
+            display: block;
+            padding: 12px 18px;
+            text-decoration: none;
+            color: #007bff;
+            font-size: 18px;
+        }
+
+        /* --- CLASSES DE ESTADO --- */
+
+        /* Simulação do estado "Quando passar o mouse" na segunda lista */
+        .item-hover {
+            background-color: #e9ecef !important;
+        }
+
+        /* Efeito real de hover para funcionalidade */
+        .paginacao li a:hover {
+            background-color: #e9ecef;
+        }
+
+        /* Ajuste para as setas e números */
+        .setas { color: #007bff; }
+    </style>
+</head>
+<body>
+
+
+    <h3>Paginação</h3>
+    <!-- Ao adicionar a class item-hover fica com li ativa -->
+    <ul class="paginacao">
+        <li><a href="#" class="setas">«</a></li>
+        <li><a href="#">1</a></li>
+        <li class=""><a href="#">2</a></li>
+        <li><a href="#">3</a></li>
+        <li><a href="#" class="setas">»</a></li>
+    </ul>
+
+</body>
+</html>
